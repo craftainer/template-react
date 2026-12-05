@@ -25,7 +25,7 @@
 # (GHSA-69fq-xp46-6x23). Renovate bumps both together.
 set -euo pipefail
 
-trivy=aquasec/trivy:0.76.2@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb
+trivy=aquasec/trivy:0.77.0@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36
 
 case "$(uname -m)" in
     aarch64 | arm64) host_arch=arm64 ;;
