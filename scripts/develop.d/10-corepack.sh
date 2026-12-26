@@ -7,7 +7,7 @@
 set -euo pipefail
 
 # renovate: datasource=npm depName=corepack
-COREPACK_VERSION=0.36.0
+COREPACK_VERSION=0.37.0
 
 node_bin_dir="$(dirname "$(readlink -f "$(command -v node)")")"
 if [[ ! -x "${node_bin_dir}/corepack" ]]; then
