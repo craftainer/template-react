@@ -38,7 +38,7 @@ IMAGE_SCAN_STRICT ?=
 # (a customManager in .github/renovate.json). The SBOM tool runs as root with
 # dist/ (the image tar) mounted read-write, so a retagged image must not run.
 # Apache-2.0.
-SYFT_IMAGE := anchore/syft:v1.57.1@sha256:03215d0e98b661d0ecbc8575dbc14d65be1743b5de5df6410aecb7e80f95b060
+SYFT_IMAGE := anchore/syft:v1.58.0@sha256:1be4f32a53fdf0e20751603b88a26853044648089a017cc5cad7f5778a9fda03
 
 # Pinned by tag and digest; Renovate updates both together. Apache-2.0. The
 # `-immutable` tag, not `vX.Y.Z`: quay.io rebuilds the plain tags daily and
